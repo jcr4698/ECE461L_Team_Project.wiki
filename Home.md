@@ -5,7 +5,7 @@ In this project, we will bring together the tools and techniques that we are lea
 https://team-project-ece461l.herokuapp.com/
 
 
-## Team Member Information 
+## Team Members 
 
 * Jan Rubio
 * Arsh Gamare
