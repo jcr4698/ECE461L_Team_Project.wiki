@@ -18,9 +18,9 @@ To begin using this Hardware-as-a-Service (HaaS) System, open up your browser of
 Upon reaching the application, you’ll see the login page.
 This page has three text fields to input a username, user id, and password. 
 
-* If you are a **first time user**, create a new username, user id, and password and then click the ‘Register’ button. A pop up will appear announcing that your account has been created and to make sure to remember your credentials.
+* If you are a ***first time user***, create a new username, user id, and password and then click the ‘Register’ button. A pop up will appear announcing that your account has been created and to make sure to remember your credentials.
 
-* If you are already an **existing user**, input your username, user id, and password that you previously used to register and click the ‘Login’ button instead.
+* If you are already an ***existing user***, input your username, user id, and password that you previously used to register and click the ‘Login’ button instead.
 
 ## Projects Page
 Upon logging in, you’ll reach your projects page.
