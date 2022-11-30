@@ -1,7 +1,15 @@
-## Project Description
+# Project Description
 In this project, we will bring together the tools and techniques that we are learning in the class to implement a Proof of Concept (PoC) for a web application for a functioning HaaS system.
 
-## User Documentation
+# Team Members 
+
+* Jan Rubio
+* Arsh Gamare
+* Sydney Thompson
+* Diego Niño
+* Kevin Wang
+
+# User Documentation
 
 ### Getting Started
 To begin using this Hardware-as-a-Service (HaaS) System, open up your browser of choice and navigate to this url: https://team-project-ece461l.herokuapp.com/
@@ -43,10 +51,4 @@ If there is a project that exists with that id, it will appear in your list of p
 If you would like to logout, you can find the ‘logout’ button at the top right corner of the screen. Clicking this button will take you back to the login page.
 
 
-## Team Members 
 
-* Jan Rubio
-* Arsh Gamare
-* Sydney Thompson
-* Diego Niño
-* Kevin Wang
