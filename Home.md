@@ -14,8 +14,6 @@ In this project, we will bring together the tools and techniques that we are lea
 ## Getting Started
 To begin using this Hardware-as-a-Service (HaaS) System, open up your browser of choice and navigate to this url: [https://team-project-ece461l.herokuapp.com/](https://team-project-ece461l.herokuapp.com/)
 
-
-
 ## Registering / Logging In
 Upon reaching the application, you’ll see the login page.
 This page has three text fields to input a username, user id, and password. 
