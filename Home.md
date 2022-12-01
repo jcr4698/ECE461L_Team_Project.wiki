@@ -12,7 +12,9 @@ In this project, we will bring together the tools and techniques that we are lea
 # User Documentation
 
 ## Getting Started
-To begin using this Hardware-as-a-Service (HaaS) System, open up your browser of choice and navigate to this url: https://team-project-ece461l.herokuapp.com/
+To begin using this Hardware-as-a-Service (HaaS) System, open up your browser of choice and navigate to this url: [https://team-project-ece461l.herokuapp.com/](https://team-project-ece461l.herokuapp.com/)
+
+
 
 ## Registering / Logging In
 Upon reaching the application, you’ll see the login page.
@@ -39,16 +41,20 @@ From left to right, you’ll find the project name, list of authorized users, th
 Each project you create will appear under the last as a list.
 
 ## Checking In / Checking Out
-To check in / check out units from the hardware sets, start by selecting between HWSet1 and HWSet2 from the dropdown. Enter a value that you would like to check in / check out in the respective text field, and then click the corresponding button below the field. Remember to note the capacity and availability of units for each hardware set. 
+To check in / check out units from the hardware sets, start by selecting between HWSet1 and HWSet2 from the dropdown. Enter a value that you would like to check in / check out in the respective text field, and then click the corresponding button below the field. Remember to note the capacity and availability of units for each hardware set. The hardware availability will automatically update if you are an authorized user.
+
 
 ## Joining an Existing Project
 To join an existing project, navigate to the bottom of the page.
 If you know of another project that you would like to join, you will need its project id.
 Type the project id into the text field and click the ‘Join’ button.
 If there is a project that exists with that id, it will appear in your list of projects above.
+Note that the text box where you enter the project ID will not automatically be cleared.
 
 ## Returning to Login Page
 If you would like to logout, you can find the ‘logout’ button at the top right corner of the screen. Clicking this button will take you back to the login page.
+Note that you may have to resize your window to see the entire logout button.
+
 
 
 
